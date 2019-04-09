@@ -4,7 +4,7 @@ Welcome to the PaperTapeReader wiki!
 
 ![Tape](http:IMG_20190325_150805.png)
 
-Video: [Reader in action](AF1QipMZaul8GUwMMamSETbKW0Jtf5er56B0URdJAOcy.htm)
+Video: [Reader in action](https://photos.app.goo.gl/pcttiy9yETaJxKhn6)
 
 Arduino libraries used:
 * Gstring.h , provides formatted stream output - source icluded
