@@ -1,8 +1,8 @@
 Welcome to the PaperTapeReader wiki!
 
-![Display](http:IMG_20190309_215754.png)
+![Display](https://github.com/DavidJRichards/PaperTapeReader/blob/master/IMG_20190309_215754.png)
 
-![Tape](http:IMG_20190325_150805.png)
+![Tape](https://github.com/DavidJRichards/PaperTapeReader/blob/master/IMG_20190325_150805.png)
 
 Video: [Reader in action](https://photos.app.goo.gl/pcttiy9yETaJxKhn6)
 
